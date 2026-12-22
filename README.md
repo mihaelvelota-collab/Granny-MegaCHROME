@@ -1,4 +1,4 @@
-﻿# Warring!!! This version is IMPOSIBLE its granny but speed is 999, you can change hardest to the MegaCHROME
+# Warring!!! This version is IMPOSIBLE its granny but speed is 999, you can change hardest to the MegaCHROME
 
 MegaCHROME is a fan mod for Granny (Steam, Windows). It is not made by DVloper, and the game itself is not included: you need your own copy from Steam.
 
@@ -12,7 +12,7 @@ MegaCHROME is a fan mod for Granny (Steam, Windows). It is not made by DVloper, 
 ## Install
 
 1. Download **Granny-MegaCHROME.zip** from [Releases](https://github.com/mihaelvelota-collab/Granny-MegaCHROME/releases/latest) and unpack all of it.
-2. Run `Install.bat`. It finds your Steam Granny, copies it into a new folder `Granny MegaCHROME` and adds BepInEx and the mod. The Steam game is not changed.
+2. Run `Install.bat`. It finds your Steam Granny, copies it into a new folder `Granny MegaCHROME` and adds the mod and BepInEx, which it downloads from the official site. The Steam game is not changed.
 3. Start Steam, then run `Granny.exe` from that folder. The first start is slow and needs internet. MegaCHROME is already chosen.
 
 Details in English and Russian are in `Instruction.txt` inside the ZIP.

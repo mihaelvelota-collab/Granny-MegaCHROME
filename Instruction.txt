@@ -1,9 +1,9 @@
 ﻿GRANNY MegaCHROME - INSTRUCTION
 
-You need: Windows and your own Granny from Steam (the normal one, not Granny Legacy). 3 GB of free space.
+You need: Windows and your own Granny from Steam (the normal one, not Granny Legacy). 3 GB of free space. Internet.
 
 1. Unpack the whole ZIP into any folder.
-2. Run Install.bat. It copies your Steam Granny into a new folder "Granny MegaCHROME" and adds the mod. The Steam game is not changed.
+2. Run Install.bat. It copies your Steam Granny into a new folder "Granny MegaCHROME" and adds BepInEx (downloaded from its official site) and the mod. The Steam game is not changed.
    Windows may warn you about a file from the internet. The installer is plain text: you can open files\install.ps1 and read it first.
 3. Start Steam.
 4. Open the folder "Granny MegaCHROME" and run Granny.exe. The first start is slow and needs internet.
@@ -16,10 +16,10 @@ To remove the mod, delete the folder "Granny MegaCHROME".
 
 ИНСТРУКЦИЯ
 
-Нужны: Windows и своя Granny из Steam (обычная, не Granny Legacy). 3 ГБ свободного места.
+Нужны: Windows и своя Granny из Steam (обычная, не Granny Legacy). 3 ГБ свободного места. Интернет.
 
 1. Распакуй весь ZIP в любую папку.
-2. Запусти Install.bat. Он сам скопирует твою Granny из Steam в новую папку "Granny MegaCHROME" и поставит мод. Игра в Steam не меняется.
+2. Запусти Install.bat. Он сам скопирует твою Granny из Steam в новую папку "Granny MegaCHROME" и поставит BepInEx (скачает с официального сайта) и мод. Игра в Steam не меняется.
    Windows может предупредить, что файл из интернета. Установщик - обычный текст: можно сначала открыть files\install.ps1 и прочитать.
 3. Включи Steam.
 4. Открой папку "Granny MegaCHROME" и запусти Granny.exe. Первый запуск долгий, нужен интернет.
